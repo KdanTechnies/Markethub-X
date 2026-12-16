@@ -13,10 +13,10 @@ export function AdminDataState({ subject }: { subject: string }) {
         <table className="w-full min-w-[520px] text-left text-xs">
           <caption className="mb-3 text-left font-semibold text-brand-navy">{subject} overview</caption>
           <thead><tr className="border-b border-brand-border text-brand-muted"><th className="px-2 py-3">Details</th><th className="px-2 py-3">Status</th><th className="px-2 py-3">Actions</th></tr></thead>
-          <tbody><tr><td colSpan={3} className="px-2 py-6 text-center text-brand-muted">Nothing to review just yet.</td></tr></tbody>
+          <tbody><tr><td colSpan={3} className="px-2 py-6 text-center text-brand-muted">Records are not loaded yet.</td></tr></tbody>
         </table>
       </div>
-      <EmptyState title={`No ${subject} to show`} description="When there’s something to review, it will appear here." />
+      <EmptyState title={`${subject} data is not loaded`} description="Records will appear here after an authorized backend response." />
     </div>
   );
 }

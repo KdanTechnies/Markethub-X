@@ -15,7 +15,7 @@ export default function MarketplacePage() {
         <MarketplaceFilters onApply={setFilters} />
         {filters ? <p role="status" className="text-xs text-brand-muted">Your filters are ready.</p> : null}
         <IntegrationNotice domain="listings">New listings from your neighbourhood will appear here.</IntegrationNotice>
-        <EmptyState title="No listings just yet" description="Check back soon or be the first to list something in your area." />
+        <EmptyState title="Listings are not loaded yet" description="Marketplace listings will appear here when listing data loads." />
         <nav aria-label="Marketplace pagination" className="flex items-center justify-center gap-3 text-xs text-brand-muted">
           <button type="button" disabled className="rounded border border-brand-border bg-white px-3 py-2 opacity-50">Previous</button>
           <span>More finds are on the way</span>

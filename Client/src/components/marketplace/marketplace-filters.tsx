@@ -8,6 +8,7 @@ import { FormField, TextInput } from "@/components/ui/form-field";
 
 export type MarketplaceFilterDraft = {
   search: string;
+  category: string;
   location: string;
   minimumPrice: string;
   maximumPrice: string;
@@ -19,6 +20,7 @@ export type MarketplaceFilterDraft = {
 
 const initialFilters: MarketplaceFilterDraft = {
   search: "",
+  category: "",
   location: "",
   minimumPrice: "",
   maximumPrice: "",
@@ -45,6 +47,7 @@ export function MarketplaceFilters({ onApply }: { onApply?: (filters: Marketplac
       <button type="button" className="mb-4 flex items-center gap-2 text-sm font-semibold text-brand-navy md:hidden" onClick={() => setDrawerOpen(!drawerOpen)} aria-expanded={drawerOpen}><SlidersHorizontal size={17} />Filters</button>
       <div className={`${drawerOpen ? "grid" : "hidden md:grid"} gap-4 sm:grid-cols-2 lg:grid-cols-4`}>
         <FormField label="Search" id="filter-search"><TextInput id="filter-search" value={filters.search} onChange={(event) => update("search", event.target.value)} placeholder="Search items" /></FormField>
+        <FormField label="Category" id="filter-category"><TextInput id="filter-category" value={filters.category} onChange={(event) => update("category", event.target.value)} placeholder="Category" /></FormField>
         <FormField label="Location" id="filter-location"><TextInput id="filter-location" value={filters.location} onChange={(event) => update("location", event.target.value)} placeholder="Town or area" /></FormField>
         <FormField label="Minimum price" id="filter-min-price"><TextInput id="filter-min-price" inputMode="decimal" value={filters.minimumPrice} onChange={(event) => update("minimumPrice", event.target.value)} placeholder="Any" /></FormField>
         <FormField label="Maximum price" id="filter-max-price"><TextInput id="filter-max-price" inputMode="decimal" value={filters.maximumPrice} onChange={(event) => update("maximumPrice", event.target.value)} placeholder="Any" /></FormField>

@@ -16,7 +16,7 @@ export default function DashboardPage() {
           <section className="grid gap-4 xl:grid-cols-2">
             <DashboardPanel title="My listings" action="Manage listings" href="/listings/new">
               <div className="grid gap-2 sm:grid-cols-3">
-                {["Active", "Pending", "Unavailable"].map((status) => <div key={status} className="rounded border border-brand-border p-3"><p className="text-xs text-brand-muted">{status}</p><p className="mt-2 text-sm font-semibold text-brand-ink">No listings yet</p></div>)}
+                {["Draft", "Pending", "Active", "Rejected", "Reserved", "Sold", "Archived"].map((status) => <div key={status} className="rounded border border-brand-border p-3"><p className="text-xs text-brand-muted">{status}</p><p className="mt-2 text-sm font-semibold text-brand-ink">Listing data not loaded</p></div>)}
               </div>
             </DashboardPanel>
             <DashboardPanel title="Saved favorites" action="View favorites" href="/favorites">
@@ -26,7 +26,7 @@ export default function DashboardPage() {
               <p className="text-sm text-brand-muted">Your conversations will appear here.</p>
             </DashboardPanel>
             <DashboardPanel title="Notifications" action="View notifications" href="/notifications">
-              <p className="text-sm text-brand-muted">You’re all caught up.</p>
+              <p className="text-sm text-brand-muted">Notification data not loaded.</p>
             </DashboardPanel>
           </section>
           <Link className="inline-flex min-h-10 items-center rounded border border-brand-border px-4 text-sm font-semibold text-brand-navy hover:bg-slate-50" href="/profile">Account settings</Link>

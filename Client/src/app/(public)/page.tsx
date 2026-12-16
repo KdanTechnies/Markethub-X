@@ -16,7 +16,7 @@ import { IntegrationNotice } from "@/components/ui/integration-notice";
 function ListingsSection({ search }: { search: string }) {
   return (
     <IntegrationNotice domain="listings">
-      {search ? `No listings found for “${search}”. Try another search or explore the marketplace.` : "New finds from your neighbourhood will appear here."}
+      {search ? `Search for “${search}” will run when marketplace data is connected.` : "New finds from your neighbourhood will appear here."}
     </IntegrationNotice>
   );
 }
@@ -88,6 +88,10 @@ export default function HomePage() {
         <ListingsSection search={term} />
       </section>
 
+      <section className="mx-auto max-w-6xl px-5 pb-16 sm:px-8 sm:pb-20" aria-labelledby="popular-heading">
+        <div className="mb-7 flex items-end justify-between gap-5"><div><p className="text-[10px] font-bold tracking-[0.17em] text-slate-500">LOVED A LITTLE CLOSER</p><h2 id="popular-heading" className="mt-3 font-display text-3xl font-medium tracking-tight text-brand-navy sm:text-4xl">Popular <em className="font-serif text-emerald-800">nearby.</em></h2></div><Link className="mb-1 flex shrink-0 items-center gap-2 text-xs font-semibold text-emerald-800" href="/marketplace">Explore marketplace <ArrowUpRight size={15} /></Link></div>
+        <IntegrationNotice domain="listings">Popular listings will appear here when the marketplace data service is connected.</IntegrationNotice>
+      </section>
       <section className="bg-[#f0f4ed] px-5 py-16 sm:px-8 sm:py-20" id="how">
         <div className="mx-auto max-w-6xl">
           <div className="mb-8 flex items-center gap-3 text-emerald-800"><Leaf size={25} /><span className="text-[10px] font-bold tracking-[0.17em]">A SMALLER WAY TO MAKE A DIFFERENCE</span></div>
@@ -101,6 +105,12 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20" aria-labelledby="benefits-heading">
+        <div className="grid gap-8 md:grid-cols-[0.8fr_1.2fr] md:items-start">
+          <div><p className="text-[10px] font-bold tracking-[0.17em] text-slate-500">A GOOD EXCHANGE FOR EVERYONE</p><h2 id="benefits-heading" className="mt-3 font-display text-3xl font-medium tracking-tight text-brand-navy sm:text-4xl">More value for<br /><em className="font-serif text-emerald-800">both sides.</em></h2></div>
+          <div className="grid gap-5 sm:grid-cols-2"><article className="rounded-md border border-brand-border bg-white p-5"><h3 className="font-display text-lg font-bold text-brand-navy">For buyers</h3><p className="mt-2 text-sm leading-6 text-brand-muted">Find new-to-you items nearby, talk directly with the seller, and inspect the item in person before deciding.</p></article><article className="rounded-md border border-brand-border bg-white p-5"><h3 className="font-display text-lg font-bold text-brand-navy">For sellers</h3><p className="mt-2 text-sm leading-6 text-brand-muted">Give useful items another life, connect with a nearby buyer, and arrange an in-person exchange directly.</p></article></div>
+        </div>
+      </section>
       <section className="mx-auto grid max-w-6xl gap-7 px-5 py-16 sm:px-8 md:grid-cols-[55px_1fr_1fr] md:items-center md:py-20" id="safety">
         <div className="grid size-11 place-items-center rounded-full bg-emerald-100 text-emerald-800"><ShieldCheck size={23} /></div>
         <div><p className="text-[10px] font-bold tracking-[0.16em] text-slate-500">A LITTLE CARE GOES A LONG WAY</p><h2 className="mt-3 font-display text-3xl font-medium tracking-tight text-brand-navy">Local feels better<br />when it feels <em className="font-serif text-emerald-800">safe.</em></h2></div>

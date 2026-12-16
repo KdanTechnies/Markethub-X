@@ -12,11 +12,11 @@ export default async function PublicProfilePage({ params }: { params: Promise<{ 
         <section className="flex flex-col gap-4 rounded-md border border-brand-border bg-white p-5 sm:flex-row sm:items-center">
           <div aria-hidden="true" className="grid size-20 shrink-0 place-items-center rounded-full bg-slate-100 text-2xl text-brand-muted">?</div>
           <div className="grid flex-1 gap-3 sm:grid-cols-2">
-            {["Display name", "Location", "Member since", "Verification status"].map((label) => <div key={label}><p className="text-[10px] font-semibold uppercase tracking-wide text-brand-muted">{label}</p><p className="mt-1 text-sm text-brand-ink">Not available yet</p></div>)}
+            {["Display name", "Location", "Member since", "Verification status", "Short biography"].map((label) => <div key={label}><p className="text-[10px] font-semibold uppercase tracking-wide text-brand-muted">{label}</p><p className="mt-1 text-sm text-brand-ink">Profile data is not loaded yet</p></div>)}
           </div>
         </section>
-        <section><h2 className="mb-3 font-display text-xl font-bold text-brand-navy">Rating and reviews</h2><EmptyState title="No reviews yet" description="Reviews will appear after this seller completes a sale." /></section>
-        <section><h2 className="mb-3 font-display text-xl font-bold text-brand-navy">Active listings</h2><EmptyState title="No active listings" description="This seller hasn’t posted any items yet." /></section>
+        <section><h2 className="mb-3 font-display text-xl font-bold text-brand-navy">Rating and reviews</h2><EmptyState title="Reviews are not loaded yet" description="Review and rating data will appear here when the profile service returns it." /></section>
+        <section><h2 className="mb-3 font-display text-xl font-bold text-brand-navy">Active listings</h2><EmptyState title="Listings are not loaded yet" description="Seller listings will appear here when profile data loads." /></section>
       </div>
     </PageContainer>
   );

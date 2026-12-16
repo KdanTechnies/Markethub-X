@@ -17,10 +17,10 @@ export function MeetupProposalCard() {
       <section aria-label="Meetup status" className="rounded-md border border-brand-border bg-brand-paper p-3">
         <h3 className="text-xs font-semibold text-brand-navy">Meetup details</h3>
         <dl className="mt-2 grid grid-cols-2 gap-2 text-[11px]">
-          <dt className="text-brand-muted">Listing</dt><dd>Details will appear here</dd>
+          <dt className="text-brand-muted">Listing</dt><dd>Listing details are not loaded yet</dd>
           <dt className="text-brand-muted">Location</dt><dd>Not agreed</dd>
           <dt className="text-brand-muted">Date and time</dt><dd>Not agreed</dd>
-          <dt className="text-brand-muted">Status</dt><dd>No meetup planned</dd>
+          <dt className="text-brand-muted">Status</dt><dd>Meetup data is not loaded yet</dd>
         </dl>
       </section>
       <ul className="list-disc space-y-1 pl-5 text-xs leading-5 text-brand-muted">{safetyGuidelines.map((tip) => <li key={tip}>{tip}</li>)}</ul>
