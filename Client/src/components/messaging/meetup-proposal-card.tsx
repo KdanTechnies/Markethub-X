@@ -30,6 +30,11 @@ export function MeetupProposalCard() {
         <FormField label="Note (optional)" id="meetup-note" error={errors.note?.message}><TextArea id="meetup-note" {...register("note")} /></FormField>
         <Button type="submit" variant="secondary">Propose meetup</Button>
       </form>
+      <section aria-label="Meetup actions" className="border-t border-brand-border pt-4">
+        <p className="text-xs text-brand-muted">
+          Accept, decline, reschedule, cancel, handover, and completion actions will appear only when supported and returned by the backend.
+        </p>
+      </section>
     </section>
   );
 }

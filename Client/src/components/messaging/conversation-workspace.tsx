@@ -11,7 +11,24 @@ export function ConversationWorkspace() {
       <section className="flex flex-col p-4">
         <IntegrationNotice domain="messages">Your conversations will appear here.</IntegrationNotice>
         <div className="my-auto py-10"><EmptyState title="Choose a conversation" description="Open a buyer or seller conversation to read messages and coordinate an in-person meetup." /></div>
-        <label className="sr-only" htmlFor="message-draft">Message</label><textarea id="message-draft" disabled placeholder="Messages are coming soon" className="min-h-20 rounded border border-brand-border bg-slate-50 p-3 text-sm" />
+        <div className="space-y-3">
+          <label className="sr-only" htmlFor="message-draft">Message</label>
+          <textarea
+            id="message-draft"
+            disabled
+            placeholder="Messages are coming soon"
+            className="min-h-20 w-full rounded border border-brand-border bg-slate-50 p-3 text-sm"
+          />
+          <div className="flex justify-end">
+            <button
+              type="submit"
+              disabled
+              className="min-h-10 rounded bg-brand-navy px-4 text-xs font-semibold text-white opacity-50"
+            >
+              Send message
+            </button>
+          </div>
+        </div>
       </section>
     </div>
   );

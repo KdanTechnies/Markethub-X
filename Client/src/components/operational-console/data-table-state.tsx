@@ -12,8 +12,28 @@ export function AdminDataState({ subject }: { subject: string }) {
       <div className="overflow-x-auto rounded-md border border-brand-border bg-white p-4">
         <table className="w-full min-w-[520px] text-left text-xs">
           <caption className="mb-3 text-left font-semibold text-brand-navy">{subject} overview</caption>
-          <thead><tr className="border-b border-brand-border text-brand-muted"><th className="px-2 py-3">Details</th><th className="px-2 py-3">Status</th><th className="px-2 py-3">Actions</th></tr></thead>
-          <tbody><tr><td colSpan={3} className="px-2 py-6 text-center text-brand-muted">Records are not loaded yet.</td></tr></tbody>
+          <thead>
+            <tr className="border-b border-brand-border text-brand-muted">
+              <th className="px-2 py-3">Details</th>
+              <th className="px-2 py-3">Status</th>
+              <th className="px-2 py-3">Authorized actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td className="px-2 py-6 text-brand-muted">Records are not loaded yet.</td>
+              <td className="px-2 py-6 text-brand-muted">Status unavailable</td>
+              <td className="px-2 py-6">
+                <button
+                  type="button"
+                  disabled
+                  className="rounded border border-brand-border px-3 py-2 text-brand-muted opacity-60"
+                >
+                  Actions from the backend
+                </button>
+              </td>
+            </tr>
+          </tbody>
         </table>
       </div>
       <EmptyState title={`${subject} data is not loaded`} description="Records will appear here after an authorized backend response." />
